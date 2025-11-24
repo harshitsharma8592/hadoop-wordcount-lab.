@@ -1,0 +1,16 @@
+<configuration>
+  <property>
+    <name>yarn.nodemanager.aux-services</name>
+    <value>mapreduce_shuffle</value>
+  </property>
+
+  <property>
+    <name>yarn.nodemanager.local-dirs</name>
+    <value>C:/hadoop_tmp/nm-local-dir</value>
+  </property>
+
+  <property>
+    <name>yarn.nodemanager.log-dirs</name>
+    <value>C:/hadoop_tmp/nm-logs</value>
+  </property>
+</configuration>

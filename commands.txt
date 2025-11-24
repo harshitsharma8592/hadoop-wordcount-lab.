@@ -1,0 +1,7 @@
+1)start-dfs.cmd
+2)start-yarn.cmd
+3)hdfs dfs -rm -r /input /output
+4)hdfs dfs -mkdir /input
+5)hdfs dfs -put C:/sample1.txt /input
+6)hadoop jar %HADOOP_HOME%\share\hadoop/mapreduce/hadoop-mapreduce-examples-3.3.6.jar wordcount /input /output
+7)hdfs dfs -cat /output/part-r-00000
